@@ -194,28 +194,170 @@ Because hello is a variable that gets hoisted at the top of script. But in hoist
 #### *Ans*
 Code for this -
 ```js
+let age = parseInt(prompt("Enter your age in digits"));
+if (age >= 18) {
+    console.log("Adult");
+    } else {
+    console.log("Minor");
+}
 ```
 
-###
-#### *Ans*
+Output for the input `22` -
+```bash
+Adult
+```
 
-###
+### b. Write a program:
+```bash
+if marks >= 90 log "A grade"
+else if marks >= 75 log "B grade"
+else if marks >= 50 log "C grade"
+else log "Fail" 
+```
 #### *Ans*
+Code for this -
+```js
+let marks = 88;
 
-###
-#### *Ans*
+if (marks >= 90) {
+  console.log("A grade");
+} else if (marks >= 75) {
+  console.log("B grade");
+} else if (marks >= 50) {
+  console.log("C grade");
+} else {
+  console.log("Fail");
+}
+```
 
-###
-#### *Ans*
+Output will be -
+```bash
+B grade
+```
 
-###
+### c. Create a variable city = "Bhopal".
+```bash
+if city is "Bhopal" log "MP"
+else if city is "Delhi" log "Capital"
+else log "Unknown City"
+```
 #### *Ans*
+code for this -
+```js
+let city = "Bhopal";
+if (city === "Bhopal") {
+  console.log("MP");
+} else if (city === "Bhopal") {
+  console.log("MP");
+} else {
+  console.log("Unknown City");
+}
+```
 
-###
-#### *Ans*
+Output will be -
+```bash
+MP
+```
 
-###
+### d. Use ternary operator:
+```bash
+let score = 40;
+if score > 35 log "Pass" else log "Fail" using ternary.
+```
 #### *Ans*
+Code for this -
+```js
+let score = 40;
+(score > 35) ? console.log("Pass") : console.log("Fail");
+```
 
-###
+Output will be -
+```bash
+Pass
+```
+
+### e. Convert this `if-else` into a `ternary`:
+```js
+if (temperature > 30) {"Hot"} else {"Pleasant"}
+```
 #### *Ans*
+Code for this -
+```js
+let temperature = 24;
+(temperature > 30) ? console.log("Hot") : console.log("Pleasant");
+```
+
+Output will be -
+```bash
+Pleasant
+```
+
+### f. Write a switch case:
+```bash
+Take day number (1 to 7)
+Print the day name.
+Default case: "Invalid Day".
+```
+#### *Ans*
+Code for this -
+```js
+let dayNo = 2;
+
+switch (dayNo) {
+  case 1:
+    console.log("Monday");
+    break;
+  case 2:
+    console.log("Tuesday");
+    break;
+  case 3:
+    console.log("Wednesday");
+    break;
+  case 4:
+    console.log("Thursday");
+    break;
+  case 5:
+    console.log("Friday");
+    break;
+  case 6:
+    console.log("Saturday");
+    break;
+  case 7:
+    console.log("Sunday");
+    break;
+  default:
+    console.error("Not Eligible");
+    break;
+}
+```
+
+Output will be -
+```bash
+Tuesday
+```
+
+### g. Using Logical operators in condition:
+```bash
+if age > 18 and country == "India" log "Eligible for Vote"
+else log "Not Eligible"
+```
+#### *Ans*
+Code for this -
+```js
+let age = 22;
+let country = "India";
+if (age > 17 && country === "India") {
+    console.log("Eligible for Vote");
+} else {
+    console.log("Not Eligible");
+}
+```
+
+Output will be -
+```bash
+Eligible for Vote
+```
+---
+*Made by __Harsh Gajrani__ with __Markdown__*  
+
+---
